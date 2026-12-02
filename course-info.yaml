@@ -1,0 +1,63 @@
+type: marketplace
+title: Reinforcement Learning
+language: English
+summary: "Imitation learning, policy gradients, actor-critic and Q-learning, with\
+  \ agents\nfor Go and Crafter.\n\nThis course contains practice tasks taught on JetBrains'\
+  \ CSAI department of \nNeapolis University of Pafos (NUP), Cyprus.\n"
+programming_language: Python
+programming_language_version: 3.12
+environment: unittest
+content:
+  - 1. Imitation Learning
+  - 2. Policy Gradient
+  - source
+additional_files:
+  - name: requirements.txt
+  - name: utils/hidden.py
+  - name: utils/__init__.py
+  - name: utils/cards.py
+  - name: utils/checker.py
+  - name: utils/nb_executor.py
+  - name: utils/run_checks.py
+  - name: utils/prepublish.py
+  - name: source/__init__.py
+  - name: source/.code/__init__.py
+  - name: source/.code/behavior_cloning.py
+  - name: source/.code/deterministic_init.py
+  - name: source/.code/device.py
+  - name: source/.code/networks/__init__.py
+  - name: source/.code/networks/core/__init__.py
+  - name: source/.code/networks/core/modules.py
+  - name: source/.code/networks/crafter/__init__.py
+  - name: source/.code/networks/crafter/networks.py
+  - name: source/.code/networks/crafter/utils.py
+  - name: source/.code/networks/go/__init__.py
+  - name: source/.code/networks/go/networks.py
+  - name: source/.code/networks/go/utils.py
+  - name: source/.code/progress.py
+  - name: source/.code/rl/__init__.py
+  - name: source/.code/rl/actor_critic.py
+  - name: source/.code/rl/callbacks.py
+  - name: source/.code/rl/policy_gradient.py
+  - name: source/.code/rl/q_learning.py
+  - name: source/.code/rl/q_actor_critic.py
+  - name: source/.code/rl/tasks.py
+  - name: source/.code/rl/trainer.py
+  - name: source/.code/rl/train_loop.py
+  - name: source/.code/rl/mlflow.py
+  - name: source/.code/rl/utils.py
+  - name: source/.code/rollouts.py
+  - name: source/.code/simulators/__init__.py
+  - name: source/.code/simulators/crafter_env.py
+  - name: source/.code/simulators/crafter_expert.py
+  - name: source/.code/simulators/go_env.py
+  - name: source/.code/simulators/pachi/__init__.py
+  - name: source/.code/torch_threads.py
+  - name: source/.code/tracking.py
+  - name: go/test_progress.py
+  - name: uv.lock
+mode: Study
+vendor:
+  name: "Mikhail Romanov, PhD"
+  email: romanov.michael.v@gmail.com
+yaml_version: 6

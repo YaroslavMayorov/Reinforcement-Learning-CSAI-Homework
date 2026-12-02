@@ -1,0 +1,115 @@
+type: edu
+files:
+  - name: crafter_cloning.py
+    visible: true
+    learner_created: false
+  - name: behavior_cloning.py
+    visible: true
+    learner_created: false
+  - name: device.py
+    visible: true
+    learner_created: false
+  - name: deterministic_init.py
+    visible: true
+    learner_created: false
+  - name: __init__.py
+    visible: true
+    learner_created: false
+  - name: networks/core/__init__.py
+    visible: true
+    learner_created: false
+  - name: networks/go/__init__.py
+    visible: true
+    learner_created: false
+  - name: networks/go/networks.py
+    visible: true
+    learner_created: false
+  - name: networks/go/utils.py
+    visible: true
+    learner_created: false
+  - name: simulators/__init__.py
+    visible: true
+    learner_created: false
+  - name: simulators/crafter_env.py
+    visible: true
+    learner_created: false
+  - name: simulators/crafter_expert.py
+    visible: true
+    learner_created: false
+  - name: simulators/go_env.py
+    visible: true
+    learner_created: false
+  - name: simulators/go_ladder.py
+    visible: true
+    learner_created: false
+  - name: simulators/pachi/__init__.py
+    visible: true
+    learner_created: false
+  - name: networks/core/modules.py
+    visible: true
+    learner_created: false
+  - name: progress.py
+    visible: true
+    learner_created: false
+  - name: tracking.py
+    visible: true
+    learner_created: false
+  - name: rollouts.py
+    visible: true
+    learner_created: false
+  - name: torch_threads.py
+    visible: true
+    learner_created: false
+  - name: networks/__init__.py
+    visible: true
+    learner_created: false
+  - name: networks/crafter/__init__.py
+    visible: true
+    learner_created: false
+  - name: networks/crafter/networks.py
+    visible: true
+    learner_created: false
+  - name: networks/crafter/utils.py
+    visible: true
+    learner_created: false
+  - name: rl/__init__.py
+    visible: true
+    learner_created: false
+  - name: rl/actor_critic.py
+    visible: true
+    learner_created: false
+  - name: rl/callbacks.py
+    visible: true
+    learner_created: false
+  - name: rl/mlflow.py
+    visible: true
+    learner_created: false
+  - name: rl/policy_gradient.py
+    visible: true
+    learner_created: false
+  - name: rl/q_actor_critic.py
+    visible: true
+    learner_created: false
+  - name: rl/q_learning.py
+    visible: true
+    learner_created: false
+  - name: rl/tasks.py
+    visible: true
+    learner_created: false
+  - name: rl/train_loop.py
+    visible: true
+    learner_created: false
+  - name: rl/trainer.py
+    visible: true
+    learner_created: false
+  - name: rl/utils.py
+    visible: true
+    learner_created: false
+  - name: .DS_Store
+    visible: true
+    learner_created: true
+  - name: networks/.DS_Store
+    visible: true
+    learner_created: true
+status: Unchecked
+record: -1
